@@ -1,1 +1,1 @@
-# proyecto_Estructura_galactica
+# proyecto_exoplanetas
